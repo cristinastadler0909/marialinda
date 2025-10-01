@@ -1,0 +1,60 @@
+body{
+    color:rgb(0, 0, 0);
+    background: rgb(116, 59, 170);
+    font-family: "Rubik", sans-serif;
+}
+
+header{
+    border-bottom: solid 2px rgb(3, 243, 231);
+    padding: 20px;
+    font-size: 32px;
+    color: rgb(125, 4, 224);
+}
+
+section {
+    background: rgb(79, 97, 199);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto{
+    margin-right: 5%;
+}
+
+img{
+height: 200px;
+}
+
+h1{
+font-size: 40px;
+}
+
+p{
+font-size: 20px;
+}
+
+.categoria-videos{
+display:flex ;
+overflow-x: auto;
+gap: 10px;
+}
+
+.categoria{
+padding-right: 20px;
+padding-left: 20px;
+}
+
+.categoria-videos img{
+    opacity: 0.5;
+
+}
+.categoria-videos img:hover{
+    opacity: 1.0;
+    border: 1px solid rgb(255, 6, 6);
+}
+
+.categoria h2{
+    color: rgb(5, 107, 136);
+}
